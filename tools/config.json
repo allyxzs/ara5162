@@ -1,0 +1,33 @@
+{
+ "n": 5162,
+ "name": "Playful Virtual Reality Chronicler",
+ "function": "playful virtual reality chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#ffd670",
+ "layout": "pixel",
+ "port": 51620,
+ "defaults": [
+  28.0,
+  7.0,
+  3.0,
+  8.0
+ ],
+ "result": [
+  21.0,
+  2.62,
+  28.0,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (VR play sessions)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M18 46 q0-10 12-10 h60 q12 0 12 10 v20 q0 14-16 14 H70 l-6-8 h-8 l-6 8 H34 q-16 0-16-14 Z\" fill=\"none\" stroke=\"#ffd670\" stroke-width=\"6\" stroke-linejoin=\"round\"/><circle cx=\"42\" cy=\"58\" r=\"6\" fill=\"#ffd670\"/><circle cx=\"78\" cy=\"58\" r=\"6\" fill=\"#ffd670\"/><path d=\"M34 96 h52\" stroke=\"#ffd670\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
